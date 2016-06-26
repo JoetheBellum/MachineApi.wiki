@@ -1,1 +1,1 @@
-If you wish to edit this wiki, please make the grammar nice.
+If you wish to edit this wiki, please ensure that the grammar is accurate.
