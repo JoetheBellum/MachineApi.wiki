@@ -1,4 +1,3 @@
-# Usage
 To add your machine, you register it with the `MachineRegistry`, which does the heavy lifting for you.
 There are three steps you must follow to get your machine working:
 
