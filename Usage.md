@@ -33,6 +33,6 @@ If your block texture base was `example:machine`, you would put:
 
 ## Finish
 To finish off, in your language file, you must localise the machine name, e.g.
-if it is called 'blockname', then you might put `blockname = My Machine Block` in assets/modid/lang/en_US.lang, where modid is your mod's id.
+if it is called 'blockname', then you might put `blockname=My Machine Block` in assets/modid/lang/en_US.lang, where modid is your mod's id.
 And in your preInit method:
     MachineRegistry.registerMachine(x);
